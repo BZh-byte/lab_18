@@ -11,5 +11,5 @@
 3. Запустить через `Ctrl+F5`.
 
 ## Блок-схемы по ГОСТ 19.701-90
-- Задание 1: `diagrams/task1_main.png`
-- Задание 2: `diagrams/task2_main.png`
+- Задание 1: `task1_main.png`
+- Задание 2: `task2_main.png`
